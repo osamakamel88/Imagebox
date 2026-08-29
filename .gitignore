@@ -1,0 +1,16 @@
+﻿.DS_Store
+/config.toml
+/config.toml.bak
+/storage/outputs/*.png
+/storage/outputs/*.jpg
+/storage/outputs/*.webp
+/storage/outputs/history.json
+__pycache__/
+app/__pycache__/
+app/services/__pycache__/
+app/utils/__pycache__/
+venv/
+.venv/
+.vscode/
+.idea/
+.streamlit/

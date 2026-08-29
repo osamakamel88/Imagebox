@@ -1,0 +1,75 @@
+﻿/* ImageBox Custom Theme & Brand Styling */
+:root {
+    --primary-color: #2e7d32;
+    --primary-light: #e8f5e9;
+    --accent-color: #1b5e20;
+    --text-dark: #1e293b;
+}
+
+.stApp {
+    background-color: #fcfdfc;
+}
+
+.imagebox-header {
+    display: flex;
+    align-items: center;
+    padding: 10px 0 20px 0;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+.imagebox-title {
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: #2e7d32;
+    margin: 0;
+    line-height: 1.1;
+}
+
+.imagebox-subtitle {
+    font-size: 0.95rem;
+    color: #64748b;
+    margin: 0;
+    margin-top: 4px;
+}
+
+.imagebox-badge {
+    background: #e8f5e9;
+    color: #2e7d32;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    display: inline-block;
+    margin-left: 10px;
+    vertical-align: middle;
+}
+
+.imagebox-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    margin-bottom: 20px;
+}
+
+.stButton>button {
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.2s ease-in-out;
+}
+
+.stButton>button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(46, 125, 50, 0.15);
+}
+
+.imagebox-footer {
+    text-align: center;
+    margin-top: 60px;
+    padding: 25px 0 15px 0;
+    border-top: 1px solid #e2e8f0;
+    color: #64748b;
+    font-size: 0.95rem;
+}
